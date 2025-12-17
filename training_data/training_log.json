@@ -1,0 +1,215 @@
+[
+  {
+    "document_id": "8dcaa6eb-e5e0-401e-8b16-c9ec1be4c499",
+    "filename": "0440 Publish FIR.pdf",
+    "timestamp": "2025-12-12T17:23:46.363267",
+    "extracted_data": {
+      "success": true,
+      "confidence_score": 0.8,
+      "field_confidences": {
+        "fir_no": 0.95,
+        "fir_date": 0.99,
+        "fir_time": 0.99,
+        "police_station": 0.85,
+        "district": 0.85,
+        "year": 0.0,
+        "occurrence_date": 0.99,
+        "occurrence_time": 0.99,
+        "occurrence_date_from": 0.99,
+        "occurrence_date_to": 0.99,
+        "occurrence_time_from": 0.9,
+        "occurrence_time_to": 0.99,
+        "entry_no": 0.95,
+        "day": 0.5,
+        "place_direction_distance": 0.5,
+        "place_address": 0.0,
+        "information_type": 0.5,
+        "complainant_name": 0.6,
+        "complainant_father_name": 0.7,
+        "complainant_dob": 0.95,
+        "complainant_nationality": 0.8,
+        "complainant_uid": 0.5,
+        "complainant_passport": 0.5,
+        "complainant_occupation": 0.7,
+        "complainant_phone": 0.0,
+        "current_address": 0.0,
+        "permanent_address": 0.0,
+        "property_value": 0.5,
+        "first_information_contents": 0.5,
+        "investigating_officer_name": 0.9,
+        "investigating_officer_rank": 0.6,
+        "investigating_officer_number": 0.6,
+        "general_diary_date": 0.6,
+        "general_diary_time": 0.6,
+        "general_diary_entry": 0.5
+      },
+      "extraction_method": "rule_based_high_confidence",
+      "incident_summary": {
+        "brief_summary": "मी कǕ. अͪविाश रमेश वाके वय 27 वशȶ, åयवसाय-ͫडलेवरी बय, राह. Ǿम िं. 01, èवताȬचे घर, | Key Details: Age: 27 | Occupation: डलेवरी बय",
+        "full_content": "मी कǕ. अविाश रमेश वाके वय 27 वशȶ, åयवसाय-डलेवरी बय, राह. Ǿम िं. 01, èवताȬचे घर,"
+      },
+      "fir_data": {
+        "basic_information": {
+          "fir_no": {
+            "value": "0440",
+            "confidence": 0.95
+          },
+          "fir_date": {
+            "value": "31/12/2021",
+            "confidence": 0.99
+          },
+          "fir_time": {
+            "value": "14:11",
+            "confidence": 0.99
+          },
+          "police_station": {
+            "value": "पोलीस ठाणे): कासारवडवली",
+            "confidence": 0.85
+          },
+          "district": {
+            "value": "ǔजãा): ठाणे शहर",
+            "confidence": 0.85
+          },
+          "year": {
+            "value": "",
+            "confidence": 0.0
+          }
+        },
+        "occurrence_details": {
+          "occurrence_date": {
+            "value": "30/12/2021",
+            "confidence": 0.99
+          },
+          "occurrence_time": {
+            "value": "13:00",
+            "confidence": 0.99
+          },
+          "occurrence_date_from": {
+            "value": "30/12/2021",
+            "confidence": 0.99
+          },
+          "occurrence_date_to": {
+            "value": "30/12/2021",
+            "confidence": 0.99
+          },
+          "occurrence_time_from": {
+            "value": "12:30",
+            "confidence": 0.9
+          },
+          "occurrence_time_to": {
+            "value": "13:00",
+            "confidence": 0.99
+          },
+          "entry_no": {
+            "value": "004",
+            "confidence": 0.95
+          },
+          "day": {
+            "value": "गǕǾवार",
+            "confidence": 0.5
+          },
+          "place_direction_distance": {
+            "value": "Ǘव, 3 क.मी.",
+            "confidence": 0.5
+          },
+          "place_address": {
+            "value": "",
+            "confidence": 0.0
+          },
+          "information_type": {
+            "value": "लेखी",
+            "confidence": 0.5
+          }
+        },
+        "complainant_details": {
+          "name": {
+            "value": "अनििाश रमेश वाकऴे",
+            "confidence": 0.6
+          },
+          "father_husband_name": {
+            "value": "(c)",
+            "confidence": 0.7
+          },
+          "date_of_birth": {
+            "value": "1994",
+            "confidence": 0.95
+          },
+          "nationality": {
+            "value": "भारत",
+            "confidence": 0.8
+          },
+          "uid_no": {
+            "value": "(f)",
+            "confidence": 0.5
+          },
+          "passport_no": {
+            "value": "Place of Issue",
+            "confidence": 0.5
+          },
+          "occupation": {
+            "value": "Date of Issue",
+            "confidence": 0.7
+          },
+          "phone": {
+            "value": "",
+            "confidence": 0.0
+          },
+          "current_address": {
+            "value": "ता 01, जी बी रोड ठाणे , समता िगर ातलीाडा, ठाणे शहर, ातलीाडा , कासारवडवली , ठाणे शहर, महाराçĚ, भारत",
+            "confidence": 0.0
+          },
+          "permanent_address": {
+            "value": "ता 01, जी बी रोड ठाणे , समता िगर ातलीाडा, ठाणे शहर, ातलीाडा , कासारवडवली , ठाणे शहर, महाराçĚ, भारत",
+            "confidence": 0.0
+          }
+        },
+        "legal_sections": {
+          "acts_and_sections": []
+        },
+        "accused_information": {
+          "accused_details": [
+            {
+              "name": "मिजीत ससंग",
+              "address": "रोड, कãयाण असे असãयाचे सांगतले, तसेच याचेकडे याचे सोबत असलेãया दोि समांची, मेि गेट, हहरािंदािी _èटेट, ातलीाडा, जी. बी. रोड,, ठाणे या हठकाणी मी ǔÝलकाड hिला_ि शींगंची hडर Ěकȧंग य डी िं. FMPC"
+            }
+          ]
+        },
+        "property_details": {
+          "total_value": "11."
+        },
+        "police_officer_details": {
+          "name": "",
+          "rank": "",
+          "number": ""
+        },
+        "general_diary": {
+          "date": "31/12/2021",
+          "time": "14:11",
+          "entry_no": "004"
+        }
+      },
+      "analysis": {
+        "key_entities": {
+          "PERSON": [],
+          "ORG": [],
+          "GPE": [],
+          "DATE": [],
+          "TIME": [],
+          "MONEY": []
+        },
+        "key_phrases": [],
+        "sentiment": "neutral"
+      },
+      "metadata": {
+        "text_length": 11345,
+        "fields_extracted": 36,
+        "processing_notes": [
+          "Incident description missing - document may be incomplete",
+          "No legal sections identified - verify document completeness"
+        ]
+      }
+    },
+    "file_size": 260655,
+    "processing_time": 9.65495
+  }
+]

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quick Test</title>
+    <script>
+        // Test the createField function
+        function testCreateField() {
+            const testData = {
+                value: "0570",
+                confidence: 0.95
+            };
+            
+            const result = createField("FIR No", testData);
+            console.log("Test result:", result);
+            console.log("Contains 'FIR No':", result.includes("FIR No"));
+            console.log("Contains '0570':", result.includes("0570"));
+            console.log("Contains '95%':", result.includes("95%"));
+        }
+
+        function createField(label, valueObj, isLong = false) {
+            // Handle both old string format and new object format with confidence
+            let value = '';
+            let confidence = null;
+            
+            // Extract value and confidence from various formats
+            if (valueObj === null || valueObj === undefined) {
+                value = '';
+            } else if (typeof valueObj === 'object') {
+                if ('value' in valueObj) {
+                    value = valueObj.value || '';
+                    confidence = valueObj.confidence || null;
+                } else {
+                    // If it's an object but not in expected format, convert to string
+                    value = String(valueObj);
+                }
+            } else {
+                value = String(valueObj);
+            }
+            
+            if (!value || value.trim() === '') {
+                return `
+                    <div class="${isLong ? "col-span-2" : ""}">
+                        <span class="font-medium text-gray-600">${label}:</span>
+                        <span class="text-gray-400 ml-2">Not found</span>
+                    </div>
+                `
+            }
+
+            const displayValue =
+                isLong && value.length > 100 ? value.substring(0, 100) + "..." : value
+            
+            // Determine color based on confidence
+            let confidenceColor = "bg-gray-100";
+            let confidenceTextColor = "text-gray-600";
+            let barColor = "bg-gray-400";
+            
+            if (confidence !== null && confidence > 0) {
+                if (confidence >= 0.8) {
+                    confidenceColor = "bg-green-100";
+                    confidenceTextColor = "text-green-700";
+                    barColor = "bg-green-500";
+                } else if (confidence >= 0.6) {
+                    confidenceColor = "bg-yellow-100";
+                    confidenceTextColor = "text-yellow-700";
+                    barColor = "bg-yellow-500";
+                } else if (confidence > 0) {
+                    confidenceColor = "bg-orange-100";
+                    confidenceTextColor = "text-orange-700";
+                    barColor = "bg-orange-500";
+                }
+            } else if (confidence === 0) {
+                confidenceColor = "bg-red-100";
+                confidenceTextColor = "text-red-700";
+                barColor = "bg-red-500";
+            }
+
+            let html = `
+                <div class="${isLong ? "col-span-2" : ""}">
+                    <div class="flex items-start justify-between gap-3">
+                        <div class="flex-1">
+                            <div class="font-medium text-gray-700">${label}</div>
+                            <div class="text-gray-800 text-sm mt-1">${displayValue}</div>
+                        </div>
+            `;
+            
+            if (confidence !== null) {
+                html += `
+                        <div class="flex items-center gap-2 flex-shrink-0 mt-1">
+                            <div class="w-16 bg-gray-300 rounded-full h-2">
+                                <div class="${barColor} h-2 rounded-full transition-all" style="width: ${confidence * 100}%"></div>
+                            </div>
+                            <span class="text-xs ${confidenceTextColor} ${confidenceColor} px-2 py-1 rounded font-semibold whitespace-nowrap">
+                                ${(confidence * 100).toFixed(0)}%
+                            </span>
+                        </div>
+                `;
+            }
+            
+            html += `
+                    </div>
+                </div>
+            `;
+
+            return html;
+        }
+    </script>
+</head>
+<body onload="testCreateField()">
+    <h1>Testing createField function</h1>
+    <p>Check console for test results</p>
+</body>
+</html>
